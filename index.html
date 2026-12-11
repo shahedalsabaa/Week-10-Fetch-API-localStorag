@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Task 01 - Weather App</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="wrap">
+    <form id="searchForm" class="search">
+      <label class="sr-only" for="cityInput">City name</label>
+      <input id="cityInput" type="search" placeholder="Enter city name (e.g., London, Gaza, Tokyo)…">
+      <button id="searchBtn" type="submit">Search</button>
+    </form>
+    <p id="modeNote"></p>
+    <section id="recentSection" aria-labelledby="recentTitle" style="display:none">
+      <h2 id="recentTitle">Recent searches</h2>
+      <div id="recentList"></div>
+    </section>
+    <p id="errorMessage" role="alert" style="display:none"></p>
+    <div id="loading" role="status" style="display:none">
+      <span class="spinner" aria-hidden="true"></span> Loading weather…
+    </div>
+    <section id="weatherCard" aria-labelledby="cityName" style="display:none">
+      <div class="weather-head">
+        <div>
+          <h2 id="cityName"></h2>
+          <p id="temperature"></p>
+          <p id="description"></p>
+        </div>
+        <img id="weatherIcon" alt="" width="88" height="88">
+      </div>
+      <dl class="metrics">
+        <div><dt>Feels like</dt><dd id="feelsLike"></dd></div>
+        <div><dt>Humidity</dt><dd id="humidity"></dd></div>
+        <div><dt>Wind speed</dt><dd id="windSpeed"></dd></div>
+        <div><dt>Pressure</dt><dd id="pressure"></dd></div>
+      </dl>
+    </section>
+    <section id="forecastSection" aria-labelledby="forecastTitle" style="display:none">
+      <h2 id="forecastTitle">5-day forecast</h2>
+      <div id="forecastRow"></div>
+    </section>
+  </main>
+  <footer>Al-Aqsa University · Web Development 1</footer>
+</body>
+</html>
